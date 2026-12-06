@@ -1,0 +1,80 @@
+VollmondBAR Buchhaltung
+Copyright (c) 2026 Roman Heierli. Alle Rechte vorbehalten.
+
+LIZENZBEDINGUNGEN (DEUTSCH)
+
+1. Eigentum
+   Diese Software, einschliesslich aller Installationsdateien, Programmteile und der
+   zugehörigen Dokumentation, ist urheberrechtlich geschützt und Eigentum von
+   Roman Heierli ("Rechteinhaber"). Es handelt sich nicht um Open-Source-Software.
+
+2. Nutzung
+   Die Nutzung ist ausschliesslich dem Verein VollmondBAR sowie Personen gestattet, denen
+   der Rechteinhaber die Nutzung ausdrücklich erlaubt hat. Dass die Installationsdateien
+   öffentlich abrufbar sind, begründet kein Nutzungsrecht für Dritte.
+
+3. Einschränkungen
+   Ohne vorherige schriftliche Zustimmung des Rechteinhabers ist es nicht erlaubt, die
+   Software ganz oder teilweise zu kopieren (ausser für die eigene erlaubte Nutzung und
+   Datensicherung), weiterzugeben, zu verkaufen, zu vermieten, öffentlich zugänglich zu
+   machen, zu verändern, zurückzuentwickeln (Reverse Engineering), zu dekompilieren oder
+   darauf aufbauende Werke zu erstellen, soweit dies nicht von zwingendem Recht erlaubt ist.
+
+4. Keine Gewährleistung
+   Die Software wird "wie besehen" und ohne jede Gewährleistung zur Verfügung gestellt.
+   Insbesondere wird keine Gewähr für Richtigkeit, Vollständigkeit oder Korrektheit von
+   Berechnungen, Auswertungen, Exporten oder Abschlüssen übernommen, ebenso wenig für
+   die Eignung für einen bestimmten Zweck oder einen fehler- und unterbruchsfreien
+   Betrieb. Ergebnisse der Software sind von den Nutzenden eigenverantwortlich zu prüfen.
+   Die Software ersetzt keine fachliche Buchhaltungs-, Revisions- oder Steuerberatung.
+
+5. Haftungsausschluss
+   Jede Haftung des Rechteinhabers für Schäden aus der Nutzung oder Nichtnutzbarkeit der
+   Software, insbesondere für Datenverlust, fehlerhafte Buchhaltungsdaten, entgangenen
+   Gewinn oder Folgeschäden, ist ausgeschlossen, soweit gesetzlich zulässig. Vorbehalten
+   bleibt die Haftung für rechtswidrige Absicht und grobe Fahrlässigkeit (Art. 100 OR).
+   Für regelmässige Datensicherungen sind die Nutzenden selbst verantwortlich.
+
+6. Anwendbares Recht
+   Es gilt ausschliesslich schweizerisches Recht. Ist eine Bestimmung unwirksam, bleiben
+   die übrigen Bestimmungen gültig.
+
+Anfragen zur Nutzung: an den Rechteinhaber über das GitHub-Profil https://github.com/TopoRH
+
+
+LICENSE TERMS (ENGLISH TRANSLATION)
+In case of doubt, the German version above prevails.
+
+1. Ownership
+   This software, including all installation files, program components and accompanying
+   documentation, is protected by copyright and owned by Roman Heierli ("Rights Holder").
+   It is not open-source software.
+
+2. Use
+   Use is permitted exclusively to the association VollmondBAR and to persons expressly
+   authorised by the Rights Holder. The public availability of the installation files does
+   not grant any third party a right of use.
+
+3. Restrictions
+   Without the prior written consent of the Rights Holder you may not copy the software in
+   whole or in part (except for your own permitted use and backups), distribute, sell, rent
+   or make it publicly available, modify, reverse engineer, decompile or create derivative
+   works, except where mandatory law permits this.
+
+4. No warranty
+   The software is provided "as is", without warranty of any kind. In particular, no
+   warranty is given for the accuracy, completeness or correctness of calculations,
+   reports, exports or closings, for fitness for a particular purpose, or for error-free or
+   uninterrupted operation. Users are responsible for checking all results. The software
+   does not replace professional accounting, audit or tax advice.
+
+5. Limitation of liability
+   To the extent permitted by law, the Rights Holder is not liable for any damage arising
+   from the use of or inability to use the software, in particular data loss, incorrect
+   accounting data, lost profits or consequential damage. Liability for unlawful intent and
+   gross negligence remains reserved (Art. 100 Swiss Code of Obligations). Users are
+   responsible for making regular backups.
+
+6. Governing law
+   This licence is governed exclusively by Swiss law. If any provision is invalid, the
+   remaining provisions remain in effect.
