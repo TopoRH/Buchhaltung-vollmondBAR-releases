@@ -15,6 +15,6 @@ Danach sucht die App selbst nach neuen Versionen (auch über Einstellungen → U
 
 ## Nutzung und Lizenz
 
-Alle Rechte vorbehalten. Die Nutzung ist nur dem Verein VollmondBAR und ausdrücklich berechtigten Personen erlaubt. Die Software wird ohne Gewähr für Richtigkeit oder Korrektheit bereitgestellt. Details in der [LICENSE](LICENSE).
+© Verein VollmondBAR Amriswil, alle Rechte vorbehalten. Die Nutzung ist nur dem Verein VollmondBAR Amriswil und ausdrücklich berechtigten Personen erlaubt. Die Software wird ohne Gewähr für Richtigkeit oder Korrektheit bereitgestellt. Details in der [LICENSE](LICENSE).
 
 Dieses Repository nimmt keine Beiträge, Issues oder Pull Requests entgegen.

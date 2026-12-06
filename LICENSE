@@ -1,16 +1,17 @@
 VollmondBAR Buchhaltung
-Copyright (c) 2026 Roman Heierli. Alle Rechte vorbehalten.
+Copyright (c) 2026 Verein VollmondBAR Amriswil. Alle Rechte vorbehalten.
 
 LIZENZBEDINGUNGEN (DEUTSCH)
 
 1. Eigentum
    Diese Software, einschliesslich aller Installationsdateien, Programmteile und der
-   zugehörigen Dokumentation, ist urheberrechtlich geschützt und Eigentum von
-   Roman Heierli ("Rechteinhaber"). Es handelt sich nicht um Open-Source-Software.
+   zugehörigen Dokumentation, ist urheberrechtlich geschützt und Eigentum des
+   Vereins VollmondBAR Amriswil ("Rechteinhaber"). Es handelt sich nicht um Open-Source-Software.
 
 2. Nutzung
-   Die Nutzung ist ausschliesslich dem Verein VollmondBAR sowie Personen gestattet, denen
-   der Rechteinhaber die Nutzung ausdrücklich erlaubt hat. Dass die Installationsdateien
+   Die Nutzung ist ausschliesslich dem Rechteinhaber, seinen Mitgliedern und Organen für
+   Vereinszwecke sowie Personen gestattet, denen der Rechteinhaber die Nutzung
+   ausdrücklich erlaubt hat. Dass die Installationsdateien
    öffentlich abrufbar sind, begründet kein Nutzungsrecht für Dritte.
 
 3. Einschränkungen
@@ -39,7 +40,7 @@ LIZENZBEDINGUNGEN (DEUTSCH)
    Es gilt ausschliesslich schweizerisches Recht. Ist eine Bestimmung unwirksam, bleiben
    die übrigen Bestimmungen gültig.
 
-Anfragen zur Nutzung: an den Rechteinhaber über das GitHub-Profil https://github.com/TopoRH
+Anfragen zur Nutzung: an den Rechteinhaber über das GitHub-Profil des Kassiers https://github.com/TopoRH
 
 
 LICENSE TERMS (ENGLISH TRANSLATION)
@@ -47,12 +48,13 @@ In case of doubt, the German version above prevails.
 
 1. Ownership
    This software, including all installation files, program components and accompanying
-   documentation, is protected by copyright and owned by Roman Heierli ("Rights Holder").
+   documentation, is protected by copyright and owned by the association Verein VollmondBAR
+   Amriswil ("Rights Holder").
    It is not open-source software.
 
 2. Use
-   Use is permitted exclusively to the association VollmondBAR and to persons expressly
-   authorised by the Rights Holder. The public availability of the installation files does
+   Use is permitted exclusively to the Rights Holder, its members and bodies for the
+   association's purposes, and to persons expressly authorised by the Rights Holder. The public availability of the installation files does
    not grant any third party a right of use.
 
 3. Restrictions
