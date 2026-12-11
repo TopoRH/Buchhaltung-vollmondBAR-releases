@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; connect-src 'self'; img-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="VB Probe">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="probe.css">
+<title>VB Probe</title>
+</head>
+<body>
+<h1>Dateiauswahl testen</h1>
+<p>Wähle eine Datenbank (.db) aus deinem kDrive. Sie wird nur auf diesem Gerät gelesen, nichts wird gesendet oder gespeichert.</p>
+<label class="knopf">Datei wählen<input id="datei" type="file"></label>
+<dl id="ergebnis" aria-live="polite"></dl>
+<h2>Dieses Gerät</h2>
+<dl id="geraet"></dl>
+<script type="module" src="probe.js"></script>
+</body>
+</html>
