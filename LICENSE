@@ -40,6 +40,11 @@ LIZENZBEDINGUNGEN (DEUTSCH)
    Es gilt ausschliesslich schweizerisches Recht. Ist eine Bestimmung unwirksam, bleiben
    die übrigen Bestimmungen gültig.
 
+7. Drittsoftware
+   Die Software enthält freie Softwarepakete anderer Rechteinhaber. Für sie gelten deren eigene
+   Lizenzen; die Hinweise stehen in der Datei DRITTLIZENZEN.txt (auch in der App unter
+   Einstellungen → App).
+
 Anfragen zur Nutzung: an den Rechteinhaber über das GitHub-Profil des Kassiers https://github.com/TopoRH
 
 
@@ -80,3 +85,7 @@ In case of doubt, the German version above prevails.
 6. Governing law
    This licence is governed exclusively by Swiss law. If any provision is invalid, the
    remaining provisions remain in effect.
+
+7. Third-party software
+   The software contains free software packages owned by others. They are governed by their own
+   licences; the notices are in the file DRITTLIZENZEN.txt (also in the app under Settings → App).
