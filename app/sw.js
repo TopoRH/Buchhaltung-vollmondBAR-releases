@@ -1,6 +1,6 @@
 // Wird beim Bauen mit Dateiliste und Kennung gefüllt (vite.config.ts)
-const CACHE = 'vb-iphone-f4f32a9d5e25';
-const FILES = ["./","./assets/db.worker-DB44o3y8.js","./assets/index-DWlcbF7V.css","./assets/index-DquMEgxn.js","./assets/sqlite3-1OfyVWLO.wasm","./assets/sqlite3-opfs-async-proxy-DZfWh9lZ.js","./icon-180.png","./icon-512.png","./index.html","./manifest.webmanifest"];
+const CACHE = 'vb-iphone-98b0459dc752';
+const FILES = ["./","./assets/db.worker-C51213g0.js","./assets/index-Cg-2vkZf.js","./assets/index-DCp84MQG.css","./assets/lizenzen-CnXSksWq.js","./assets/sqlite3-1OfyVWLO.wasm","./assets/sqlite3-opfs-async-proxy-DZfWh9lZ.js","./icon-180.png","./icon-512.png","./index.html","./manifest.webmanifest"];
 
 self.addEventListener('install', event => {
     event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))));
