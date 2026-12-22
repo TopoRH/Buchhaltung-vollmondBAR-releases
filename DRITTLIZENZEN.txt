@@ -18,7 +18,7 @@ Diese Datei wird mit «npm run drittlizenzen» erzeugt; nicht von Hand ändern.
 @dnd-kit/utilities 3.2.2  (MIT)
 @fast-csv/format 5.0.8  (MIT)
 @fast-csv/parse 5.0.8  (MIT)
-@fontsource/inter 5.3.0  (OFL-1.1)
+@fontsource/inter 5.3.2  (OFL-1.1)
 @noble/hashes 2.5.0  (MIT)
 @nuintun/qrcode 5.1.0  (MIT)
 @reduxjs/toolkit 2.16.0  (MIT)
@@ -43,7 +43,7 @@ d3-time-format 4.1.1  (ISC)
 d3-timer 3.0.2  (ISC)
 dayjs 1.11.23  (MIT)
 decimal.js-light 2.5.1  (MIT)
-devextreme-exceljs-fork 6.0.0  (MIT)
+devextreme-exceljs-fork 6.0.1  (MIT)
 es-toolkit 1.53.2  (MIT)
 eventemitter3 5.0.4  (MIT)
 fast-csv 5.0.8  (MIT)
@@ -61,7 +61,7 @@ jspdf 4.2.1  (MIT)
 jspdf-autotable 5.0.9  (MIT)
 jszip 3.10.2  ((MIT OR GPL-3.0-or-later))
 lie 3.3.0  (MIT)
-lucide-react 1.91.0  (ISC)
+lucide-react 1.95.0  (ISC)
 node-addon-api 8.9.2  (MIT)
 node-fetch 2.7.0  (MIT)
 opencollective-postinstall 2.0.3  (MIT)
@@ -72,8 +72,8 @@ process-nextick-args 2.0.1  (MIT)
 react 19.3.1  (MIT)
 react-dom 19.3.1  (MIT)
 react-redux 9.3.1  (MIT)
-react-router 7.18.7  (MIT)
-react-router-dom 7.18.7  (MIT)
+react-router 7.18.8  (MIT)
+react-router-dom 7.18.8  (MIT)
 readable-stream 2.3.8  (MIT)
 readable-stream 3.6.2  (MIT)
 recharts 3.11.3  (MIT)
@@ -183,7 +183,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-Gilt für: @fontsource/inter 5.3.0
+Gilt für: @fontsource/inter 5.3.2
 ------------------------------------------------------------------------------
 Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter) Inter-Italic[opsz,wght].ttf: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
 
@@ -793,7 +793,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
-Gilt für: devextreme-exceljs-fork 6.0.0
+Gilt für: devextreme-exceljs-fork 6.0.1
 ------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -842,6 +842,46 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+es-toolkit
+
+Parts of the test suite and compatibility layer in es-toolkit/compat are
+derived from Lodash (https://github.com/lodash/lodash).
+
+Lodash copyright notice and MIT permission notice:
+
+Copyright OpenJS Foundation and other contributors <https://openjsf.org/>
+
+Based on Underscore.js, copyright Jeremy Ashkenas,
+DocumentCloud and Investigative Reporters & Editors <http://underscorejs.org/>
+
+This software consists of voluntary contributions made by many
+individuals. For exact contribution history, see the revision history
+available at https://github.com/lodash/lodash
+
+The following license applies to all parts of this software except as
+documented below:
+
+====
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
 Gilt für: eventemitter3 5.0.4
@@ -1764,7 +1804,7 @@ The above copyright notice and this permission notice shall be included in all c
 **THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.**
 
 ------------------------------------------------------------------------------
-Gilt für: lucide-react 1.91.0
+Gilt für: lucide-react 1.95.0
 ------------------------------------------------------------------------------
 ISC License
 
@@ -2152,7 +2192,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------------------------------------------------------------------
-Gilt für: react-router 7.18.7, react-router-dom 7.18.7
+Gilt für: react-router 7.18.8, react-router-dom 7.18.8
 ------------------------------------------------------------------------------
 MIT License
 
