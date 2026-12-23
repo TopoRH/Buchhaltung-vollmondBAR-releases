@@ -8,7 +8,7 @@ Die neueste Version steht unter **[Releases](https://github.com/TopoRH/Buchhaltu
 
 Die .dmg öffnen und „VollmondBAR Buchhaltung“ in den Ordner **Programme** ziehen. Beim ersten Start fragt macOS eventuell nach: Systemeinstellungen → Datenschutz & Sicherheit → „Trotzdem öffnen“.
 
-Danach sucht die App selbst nach neuen Versionen (auch über Einstellungen → Updates) und installiert sie auf Wunsch. Vor jedem Update wird die Datenbank gesichert.
+Danach sucht die App selbst nach neuen Versionen (auch über Einstellungen → App) und installiert sie auf Wunsch. Vor jedem Update wird die Datenbank gesichert.
 
 ## Nutzung und Lizenz
 
