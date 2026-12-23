@@ -6,8 +6,6 @@ Hier liegen ausschliesslich die fertigen Versionen der Buchhaltungs-App des Vere
 
 Die neueste Version steht unter **[Releases](https://github.com/TopoRH/Buchhaltung-vollmondBAR-releases/releases/latest)**: `…-Mac-arm64.dmg` für Macs mit Apple-Chip (M1 und neuer).
 
-Für Macs mit Intel-Prozessor gibt es keine neuen Versionen mehr. Die letzte ist [3.22.4](https://github.com/TopoRH/Buchhaltung-vollmondBAR-releases/releases/tag/v3.22.4) (`…-Mac-x64.dmg`).
-
 Die .dmg öffnen und „VollmondBAR Buchhaltung“ in den Ordner **Programme** ziehen. Beim ersten Start fragt macOS eventuell nach: Systemeinstellungen → Datenschutz & Sicherheit → „Trotzdem öffnen“.
 
 Danach sucht die App selbst nach neuen Versionen (auch über Einstellungen → Updates) und installiert sie auf Wunsch. Vor jedem Update wird die Datenbank gesichert.
