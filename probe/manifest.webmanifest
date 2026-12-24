@@ -1,2 +1,0 @@
-{ "name": "VollmondBAR Probe", "short_name": "VB Probe", "start_url": "./", "display": "standalone", "lang": "de-CH",
-  "icons": [{ "src": "icon.png", "sizes": "180x180", "type": "image/png" }] }
